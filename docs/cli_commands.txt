@@ -1,0 +1,4 @@
+#tree + cat directory
+
+(tree -a -I '.git|__pycache__|*.pyc|logs|data/db/backups' && echo -e "\n\n\x1b[1;33m=== FILE CONTENTS ===\x1b[0m\n" && find . -type f ! -path '*/.git/*' ! -path '*/__pycache__/*' ! -path '*/logs/*' ! -path '*/data/db/backups/*' ! -path '*/data/db/state.db' | sort | while read -r f; do echo -e "\n\x1b[1;36m=== $f ===\x1b[0m"; cat "$f" 2>/dev/null || echo " (binary or unreadable)"; echo "────────────────────────────────────────────────"; done)
+

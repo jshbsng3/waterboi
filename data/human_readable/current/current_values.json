@@ -1,0 +1,15 @@
+{
+    "calibration":"0",
+    "tare":"0",
+    "dose_count_today":"0",
+    "last_dose": {
+        "timestamp":"YYYY-MM-DD 00:00:00",
+        "projected":"0",
+        "duration": "0",
+        "realized":"0"
+    },
+    "weight": {
+        "raw":"0",
+        "latest":"0",
+    }
+}
